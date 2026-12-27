@@ -1,0 +1,226 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sổ điểm • UEH</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f8;color:#163339;font:15px/1.5 "Segoe UI",sans-serif;--green:#00786f;--line:#e1e8e8;--gray:#60757c}header{background:white;border-bottom:1px solid var(--line)}main,.bar{width:min(1180px,92%);margin:auto}.bar,.row,.flex,button,.brand,nav{display:flex;align-items:center;gap:12px}.bar,.row{justify-content:space-between}.bar{height:74px}.brand{font-size:22px;font-weight:750;letter-spacing:-.7px}.brand span{color:var(--green);font-size:13px;letter-spacing:1px;border-left:1px solid #d7dede;padding-left:12px}svg{display:block}.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}button,input,select{font:inherit;color:inherit;border:1px solid #dce4e6;border-radius:10px;background:white;padding:9px 13px;min-width:0}button{font-size:14px;cursor:pointer;font-weight:600;gap:8px;justify-content:center}button:hover{background:#eef7f6;color:#00675e}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #69c5bb}.plain,nav button{background:transparent;border:0;color:var(--gray)}.primary,.brand i{background:var(--green);color:white;border:0;padding:12px 18px}.primary:hover{background:#005e57;color:white}.brand i{padding:9px;border-radius:12px}.brand svg{width:25px;height:25px}.avatar{background:#d7eee9;border-radius:50%;padding:10px;color:#036e64;font-weight:bold;font-size:14px}.intro{margin:32px 0 24px}h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:-1.1px}h2{font-size:19px;letter-spacing:-.4px}p,small,.muted,footer{color:var(--gray)}small,footer{font-size:13px}.grid{display:grid;grid-template-columns:1fr 1.16fr;gap:22px;margin-bottom:24px}.card,dialog{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 3px 9px #153e4804;min-width:0}.hero{background:#dff4ef;position:relative;isolation:isolate;overflow:hidden;color:#064942;border-color:#cae9e3;padding:27px 30px}.art{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.big{font-size:57px;font-weight:720;letter-spacing:-2px;line-height:1.38}.big span{font-size:21px;letter-spacing:0;font-weight:500;color:#497772}.badge{background:#fff9;color:#00675d;padding:5px 11px;border-radius:20px;font-size:13px;font-weight:650;display:inline-flex;align-items:center;gap:6px}.stats{display:flex;gap:22px;margin-top:24px}.stats div+div{border-left:1px solid #93c6bc;padding-left:22px}.stats b{font-size:22px;display:block}.stats small{color:#305e5b}.switch{display:flex;border-radius:10px;background:#f1f4f5;padding:3px;gap:2px}.switch button{padding:6px 12px;font-size:13px;border:none;background:none;color:var(--gray)}.switch .on{background:white;color:var(--green);box-shadow:0 1px 4px #1232}.chart{width:100%;height:auto;margin-top:15px}.lower{grid-template-columns:minmax(0,2.22fr) minmax(305px,1fr);align-items:start}.table{padding:0;overflow:hidden}.pad{padding:21px 24px 0}nav{gap:22px;margin-top:12px}nav button{padding:12px 0;border-radius:0;border-bottom:3px solid transparent}nav .on{border-color:var(--green);color:var(--green)}select{font-size:14px;max-width:100%}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:14px 9px;border-top:1px solid #edf0f1;text-align:center}td:first-child,th:first-child{text-align:left;padding-left:24px}th{background:#f8fafa;font-size:13px;color:var(--gray);font-weight:600;white-space:nowrap}td:first-child{font-weight:600;overflow-wrap:anywhere}td small{display:block;font-weight:400;margin-top:3px;font-size:12px}td input{width:75px;text-align:center;padding:8px 3px}td button{padding:8px}td:last-child{padding-right:15px}td .badge{background:#e1f5ef}td .bad{background:#ffe6dc;color:#a73a19}.group{background:#f5f9f9;color:#426666;font-size:13px}.group td{padding-block:9px}.goal h2,.green,a{color:var(--green)}.goal .icon{width:23px;height:23px}.goal input{width:84px;padding:7px;text-align:center;font-weight:600}.goal .row{margin-top:17px}.goal p{font-size:14px;margin-top:12px}.forecast{background:#eaf7f4;padding:16px;border-radius:13px;margin-top:18px}.forecast b{font-size:32px;color:#00695f}.track{height:7px;background:#cfdfdd;border-radius:5px;position:relative;margin:10px 0}.track i{display:block;height:100%;background:#009486;border-radius:5px}.track em{position:absolute;top:-4px;height:15px;width:3px;background:#f4914d}.goal button{width:100%;margin-top:14px}footer{padding:0 0 32px}dialog{width:min(480px,95%);color:inherit;box-shadow:0 20px 80px #1233}dialog::backdrop{background:#102f395c}form,.fields,label{display:grid;gap:13px}label{gap:5px;font-weight:600;font-size:14px}.fields{grid-template-columns:1fr 1fr}label>*{width:100%;font-weight:400}dialog p{font-size:14px;margin:10px 0}dialog td{padding:6px}.danger{color:#a13c29} [hidden]{display:none!important}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.goal{grid-row:1}.hero{min-height:245px}.art{width:540px;left:auto}.goal .forecast{margin-top:10px}.chart{max-height:210px}}
+@media(max-width:600px){body{font-size:14px}.bar{height:62px}.bar .plain{font-size:0;padding:6px;gap:0}.brand{font-size:18px}.intro{margin:20px 0;flex-wrap:wrap}h1{font-size:25px}.intro p{font-size:13px}.intro .primary{width:100%}.card:not(.table){padding:17px}.hero{min-height:0}.art{width:390px;right:-40px}.stats{margin-top:16px;gap:12px}.stats div+div{padding-left:12px}.stats small{font-size:12px}.stats b{font-size:19px}.big{font-size:44px}.grid{gap:14px;margin-bottom:14px}.pad{padding:16px 12px 0}h2{font-size:16px}nav{gap:14px}nav button{font-size:13px}.switch button{padding:5px 8px}td,th{font-size:12px;padding:10px 4px}td:first-child,th:first-child{padding-left:10px}td:last-child{padding-right:4px}td input{width:53px}td button{padding:4px}.optional{display:none}footer{flex-wrap:wrap}.chart{margin-top:8px}}
+</style>
+</head><body><header><div class="bar"><div class="brand"><i data-icon="cap"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M1 9l11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"></path></svg></i>Sổ điểm <span>UEH</span></div><div class="flex"><button class="plain" onclick="rules.showModal()" data-icon="book" title="Quy đổi điểm"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5Q17 3 12 6v15"></path></svg>Quy đổi điểm</button><button class="plain" onclick="backup()" data-icon="down" title="Tải bản sao HTML"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"></path></svg>Tải bản sao</button><div class="avatar">TB</div></div></div></header>
+<main><div class="row intro"><div><h1>Kết quả học tập</h1><p>Kinh doanh quốc tế ISB &nbsp;·&nbsp; Khóa 50</p></div><button class="primary" onclick="edit()" data-icon="plus"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"></path></svg>Thêm học phần</button></div>
+<div class="grid"><section class="card hero">
+<svg class="art" viewBox="0 0 540 270" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#e2f6f1"></stop><stop offset="1" stop-color="#bde8e3"></stop></linearGradient><linearGradient id="fade"><stop offset=".32" stop-color="#e0f5ef"></stop><stop offset=".66" stop-color="#e0f5ef" stop-opacity="0"></stop></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H540V270H0z"></path><circle cx="385" cy="100" r="46" fill="#ffcb89"></circle>
+<path fill="#fff" opacity=".75" d="M286 102q0-10 15-10a19 19 0 0136 1q23-3 23 9M468 58q1-9 14-8a16 16 0 0131-1q20-1 22 9"></path>
+<path stroke="#26776f" stroke-width="1.8" fill="none" d="M314 55q6-1 10 5 2-6 10-8m9-13q5-1 8 4 2-5 8-6m-70 34q4-1 7 3 1-4 6-5"></path>
+<path fill="#93d2cc" d="M150 218L307 125 330 137 368 111 497 182 540 132V270H150"></path>
+<path fill="#5bb8ae" d="M140 258L330 154 355 160 444 85 540 166V270H140"></path>
+<path fill="#228f87" d="M444 85L423 139 397 163 401 180 295 270H540V166Z"></path>
+<path fill="#f6fffa" d="M392 129L444 85 486 121 452 109 442 117 432 107 413 127 412 120Z"></path>
+<path stroke="#165751" stroke-width="3" d="M444 86V32"></path><path fill="#fc7b42" d="M445 32Q462 27 481 40L445 54Z"></path>
+<path fill="#10756f" d="M234 270Q339 193 408 196T540 139V270"></path><path fill="#075753" d="M342 270Q464 197 540 217V270"></path>
+<g fill="#064945"><path transform="translate(473 228) scale(0.75)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path><path transform="translate(498 222) scale(1.15)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path><path transform="translate(517 228) scale(0.83)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path><path transform="translate(529 231) scale(1.42)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path><path transform="translate(450 242) scale(0.6)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path><path transform="translate(383 265) scale(0.7)" d="M0-59L-10-33H-6L-14-18H-8L-17 0H17L8-18H14L6-33H10Z"></path></g>
+<path fill="url(#fade)" d="M0 0H540V270H0z"></path></svg>
+<strong>GPA tích lũy</strong><div class="big" id="gpa">3,35 <span>/ 4,00</span></div><span class="badge" id="rank">✦  Giỏi</span><div class="stats" id="stats"><div><small>Trung bình hệ 10</small><b>7,85</b></div><div><small>Tín chỉ tích lũy</small><b>99</b></div></div></section>
+<section class="card"><div class="row"><h2>GPA theo học kỳ</h2><div class="switch"><button id="four" onclick="chart(4)" class="on">Hệ 4</button><button id="ten" onclick="chart(10)" class="">Hệ 10</button></div></div><div id="plot"><svg class="chart" viewBox="0 0 545 180" font-size="13" text-anchor="middle" fill="#64777e"><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#32b9a3" stop-opacity=".28"></stop><stop offset="1" stop-color="#32b9a3" stop-opacity=".01"></stop></linearGradient></defs><text x="15" y="23">4,0</text><path stroke="#dae3e4" stroke-dasharray="4 4" d="M38 18H532"></path><text x="15" y="64.66666666666666">3,2</text><path stroke="#dae3e4" stroke-dasharray="4 4" d="M38 59.666666666666664H532"></path><text x="15" y="106.33333333333333">2,3</text><path stroke="#dae3e4" stroke-dasharray="4 4" d="M38 101.33333333333333H532"></path><text x="15" y="148">1,5</text><path stroke="#dae3e4" stroke-dasharray="4 4" d="M38 143H532"></path><path fill="url(#fill)" d="M65,74.25 L137.83333333333331,61.75 L210.66666666666666,31.333333333333332 L283.5,34.66666666666667 L356.3333333333333,34.66666666666667 L429.1666666666667,46.571428571428584 L502,60.85714285714286 V144H65Z"></path><polyline fill="none" stroke="#00877a" stroke-width="3" points="65,74.25 137.83333333333331,61.75 210.66666666666666,31.333333333333332 283.5,34.66666666666667 356.3333333333333,34.66666666666667 429.1666666666667,46.571428571428584 502,60.85714285714286"></polyline><circle cx="65" cy="74.25" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="65" y="63.25" fill="#12534f" font-weight="650">2,88</text><text x="65" y="171"><title>HKC 2024</title>HKC ’24</text><circle cx="137.83333333333331" cy="61.75" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="137.83333333333331" y="50.75" fill="#12534f" font-weight="650">3,13</text><text x="137.83333333333331" y="171"><title>HKD 2025</title>HKD ’25</text><circle cx="210.66666666666666" cy="31.333333333333332" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="210.66666666666666" y="20.333333333333332" fill="#12534f" font-weight="650">3,73</text><text x="210.66666666666666" y="171"><title>HKG 2025</title>HKG ’25</text><circle cx="283.5" cy="34.66666666666667" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="283.5" y="23.66666666666667" fill="#12534f" font-weight="650">3,67</text><text x="283.5" y="171"><title>HKC 2025</title>HKC ’25</text><circle cx="356.3333333333333" cy="34.66666666666667" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="356.3333333333333" y="23.66666666666667" fill="#12534f" font-weight="650">3,67</text><text x="356.3333333333333" y="171"><title>HKD 2026</title>HKD ’26</text><circle cx="429.1666666666667" cy="46.571428571428584" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="429.1666666666667" y="35.571428571428584" fill="#12534f" font-weight="650">3,43</text><text x="429.1666666666667" y="171"><title>HKG 2026</title>HKG ’26</text><circle cx="502" cy="60.85714285714286" r="5" fill="white" stroke="#00877a" stroke-width="3"></circle><text x="502" y="49.85714285714286" fill="#12534f" font-weight="650">3,14</text><text x="502" y="171"><title>HKC 2026</title>HKC ’26</text></svg></div></section></div>
+<div class="grid lower"><section class="card table"><div class="pad"><div class="row"><h2>Bảng điểm</h2><select id="term" aria-label="Lọc học kỳ" onchange="list()"><option value="">Tất cả học kỳ</option><option>HKC 2024</option><option>HKD 2025</option><option>HKG 2025</option><option>HKC 2025</option><option>HKD 2026</option><option>HKG 2026</option><option>HKC 2026</option><option>HKD 2027</option><option>Chưa phân học kỳ</option></select></div><nav id="tabs"><button class="on" onclick="tab=0;list()">Chờ điểm (5)</button><button class="" onclick="tab=1;list()">Đã có điểm (27)</button><button class="" onclick="tab=2;list()">Tất cả (38)</button></nav></div><div id="rows"><table><thead><tr><th>Học phần</th><th>TC</th><th>Dự kiến</th><th>Chữ</th><th class="optional">Hệ 4</th><th></th></tr></thead><tbody><tr class="group"><td colspan="6">HKD 2027 &nbsp; · &nbsp; 16 tín chỉ chờ điểm</td></tr><tr><td>Problem Solving in Organization in International Business<small>BUS304</small></td><td>4</td><td><input aria-label="Dự kiến Problem Solving in Organization in International Business" placeholder="—" type="number" min="0" max="10" step=".1" value="" oninput="plan(this,33)" onchange="this.reportValidity()"></td><td id="l33">—</td><td class="optional" id="v33">—</td><td><button title="Sửa học phần" aria-label="Sửa Problem Solving in Organization in International Business" class="plain" onclick="edit(33)"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4"></path></svg></button></td></tr><tr><td>Export Strategy and Application<small>BUS305</small></td><td>4</td><td><input aria-label="Dự kiến Export Strategy and Application" placeholder="—" type="number" min="0" max="10" step=".1" value="" oninput="plan(this,34)" onchange="this.reportValidity()"></td><td id="l34">—</td><td class="optional" id="v34">—</td><td><button title="Sửa học phần" aria-label="Sửa Export Strategy and Application" class="plain" onclick="edit(34)"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4"></path></svg></button></td></tr><tr><td>Managing in the Global Environment<small>BUS307</small></td><td>4</td><td><input aria-label="Dự kiến Managing in the Global Environment" placeholder="—" type="number" min="0" max="10" step=".1" value="" oninput="plan(this,35)" onchange="this.reportValidity()"></td><td id="l35">—</td><td class="optional" id="v35">—</td><td><button title="Sửa học phần" aria-label="Sửa Managing in the Global Environment" class="plain" onclick="edit(35)"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4"></path></svg></button></td></tr><tr><td>The Markets of Asia<small>BUS309</small></td><td>4</td><td><input aria-label="Dự kiến The Markets of Asia" placeholder="—" type="number" min="0" max="10" step=".1" value="" oninput="plan(this,36)" onchange="this.reportValidity()"></td><td id="l36">—</td><td class="optional" id="v36">—</td><td><button title="Sửa học phần" aria-label="Sửa The Markets of Asia" class="plain" onclick="edit(36)"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4"></path></svg></button></td></tr><tr class="group"><td colspan="6">Chưa phân học kỳ &nbsp; · &nbsp; 10 tín chỉ chờ điểm</td></tr><tr><td>Final Business Projects<small>RES401</small></td><td>10</td><td><input aria-label="Dự kiến Final Business Projects" placeholder="—" type="number" min="0" max="10" step=".1" value="" oninput="plan(this,37)" onchange="this.reportValidity()"></td><td id="l37">—</td><td class="optional" id="v37">—</td><td><button title="Sửa học phần" aria-label="Sửa Final Business Projects" class="plain" onclick="edit(37)"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4"></path></svg></button></td></tr></tbody></table></div></section>
+<section class="card goal"><h2 class="flex" data-icon="target"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M21 11a9 9 0 1 1-8-8M16 12a4 4 0 1 1-4-4m0 4 9-9m-4 0v4h4"></path></svg>Dự trù GPA</h2><label class="row">GPA mục tiêu<input id="goal" type="number" step=".01" min="0" max="4" oninput="forecast()"></label><div id="result" aria-live="polite"><div class="forecast"><small>GPA hiện tại</small><div><b>3,35</b> / 4,00</div><div class="track"><i style="width:83.83838383838383%"></i><em style="left:82%"></em></div><small>Hệ 10 · 7,85 &nbsp; / &nbsp; Giỏi</small></div><p>Cần trung bình ít nhất <b>3,00/4</b> cho <b>26 tín chỉ</b> chưa nhập để đạt 3,28.</p><p><small>Tính trên tất cả học kỳ trong bảng. Điểm dự kiến không thay đổi GPA chính thức.</small></p></div><button onclick="clearPlans()">Xóa điểm dự kiến</button><details style="margin-top:16px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Đối chiếu chương trình ISB K50</summary><p>RES401 · Final Business Projects là môn bắt buộc 10 tín chỉ, chưa phân học kỳ. Môn này được thêm để dự trù, chưa có trong bảng điểm UEH.</p><p>Nhóm tự chọn cần 8 tín chỉ. MAR306 đã đạt 4 tín chỉ, BUS309 đang chờ điểm 4 tín chỉ.</p><p>FOU406 · Military Education là môn điều kiện 4 tín chỉ. Bảng điểm ghi SDE599001 (5 tín chỉ ngoài chương trình). Cần xác nhận việc công nhận với UEH. Cả hai đều không tính GPA.</p><p><a href="https://student.ueh.edu.vn/Home/StudyPrograms" target="_blank" rel="noreferrer">Chương trình đào tạo UEH ↗</a></p></details></section></div>
+<footer class="row"><span id="status">Dữ liệu cá nhân trên trình duyệt này</span><a href="https://student.ueh.edu.vn/Home/Marks" target="_blank" rel="noreferrer">Xem bảng điểm UEH ↗</a></footer></main>
+<dialog id="editor"><form id="form"><div class="row"><h2 id="titleEdit"></h2><button type="button" class="plain" onclick="editor.close()">Đóng</button></div>
+<label>Tên học phần<input id="course" required="" maxlength="150" pattern=".*\S.*"></label>
+<div class="fields"><label>Mã học phần<input id="code" maxlength="25"></label><label>Tín chỉ<input id="credit" type="number" min="0" max="100" required=""></label>
+<label>Học kỳ<input id="semester" list="terms" required="" maxlength="30" pattern=".*\S.*"><datalist id="terms"><option>HKC 2024</option><option>HKD 2025</option><option>HKG 2025</option><option>HKC 2025</option><option>HKD 2026</option><option>HKG 2026</option><option>HKC 2026</option><option>HKD 2027</option><option>Chưa phân học kỳ</option></datalist></label>
+<label>Loại học phần<select id="kind"><option value="">Tính GPA</option><option value="*">Điều kiện / ngoài CT</option><option>M</option><option>P</option><option>I</option><option>X</option></select></label></div>
+<label>Loại điểm<select id="mode"><option value="real">Chính thức</option><option value="plan">Dự kiến</option></select></label>
+<label>Cách nhập<select id="method"><option value="direct">Điểm tổng kết</option><option value="parts">Quá trình và cuối kỳ</option></select></label>
+<label id="direct">Điểm hệ 10<input id="score" type="number" min="0" max="10" step="any" placeholder="Để trống nếu chưa có"></label>
+<div id="parts" hidden=""><div class="fields"><label>Quá trình<input id="qt" type="number" min="0" max="10" step="any"></label><label>Trọng số QT (%)<input id="weight" type="number" min="1" max="70" required=""></label><label>Cuối kỳ<input id="ck" type="number" min="0" max="10" step="any"></label><label>Điểm chữ mong muốn<select id="want"><option value="9">A+</option><option value="8.5">A</option><option value="8">B+</option><option value="7">B</option><option value="6.5">C+</option><option value="5.5">C</option><option value="5">D+</option></select></label></div><p>Nhập 0 nếu vắng không phép. Để trống nếu chưa có điểm.</p></div>
+<div class="green" id="preview"></div><div class="row"><button type="button" class="plain danger" id="remove">Xóa môn</button><button class="primary">Lưu học phần</button></div></form></dialog>
+<dialog id="rules"><div class="row"><h2>Quy đổi điểm UEH</h2><button onclick="rules.close()">Đóng</button></div><p>Điểm môn làm tròn đến 0,1 trước khi đổi sang hệ 4. GPA = tổng (điểm hệ 4 × tín chỉ) chia tổng tín chỉ tính điểm.</p><table id="scale"><tbody><tr><th>Hệ 10</th><th>Chữ</th><th>Hệ 4</th></tr><tr><td>9,0 – 10,0</td><td>A+</td><td>4,0</td></tr><tr><td>8,5 – 8,9</td><td>A</td><td>4,0</td></tr><tr><td>8,0 – 8,4</td><td>B+</td><td>3,5</td></tr><tr><td>7,0 – 7,9</td><td>B</td><td>3,0</td></tr><tr><td>6,5 – 6,9</td><td>C+</td><td>2,5</td></tr><tr><td>5,5 – 6,4</td><td>C</td><td>2,0</td></tr><tr><td>5,0 – 5,4</td><td>D+</td><td>1,5</td></tr><tr><td>4,0 – 4,9</td><td>D</td><td>1,0</td></tr><tr><td>3,0 – 3,9</td><td>F+</td><td>0,5</td></tr><tr><td>0,0 – 2,9</td><td>F</td><td>0,0</td></tr></tbody></table><p>Đạt từ 5,0. Nếu một thành phần bằng 0 hoặc vắng không phép, điểm môn tối đa 4,9. M, P được cộng tín chỉ. I, X, M, P và môn điều kiện (*) không tính GPA.</p><p>Mốc học lực hệ 4 từ cao xuống thấp gồm Xuất sắc (3,6), Giỏi (3,2), Khá (2,5), Trung bình (2), Yếu (1), Kém (dưới 1).</p><a target="_blank" rel="noreferrer" href="https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/danh-gia-ket-qua-hoc-tap/trinh-do-dai-hoc/">Quy định của UEH ↗</a></dialog>
+<script id="seed" type="application/json">{"courses":[{"id":"ADM537000","c":0,"s":null,"n":"Adviser Meetings 1.1","t":"HKC 2024","k":"*"},{"id":"ECO101","c":4,"s":6.6,"n":"Principles of Economics","t":"HKC 2024","k":""},{"id":"FOU106","c":4,"s":7.9,"n":"Academic English","t":"HKC 2024","k":""},{"id":"MAR101","c":4,"s":8.3,"n":"Principles of Marketing","t":"HKC 2024","k":""},{"id":"MAT101","c":4,"s":6.6,"n":"Mathematics for Business","t":"HKC 2024","k":""},{"id":"ACC201","c":4,"s":7,"n":"Principles of Accounting","t":"HKD 2025","k":""},{"id":"ADM537002","c":0,"s":null,"n":"Adviser Meetings 2.1","t":"HKD 2025","k":"*"},{"id":"FOU105","c":4,"s":8,"n":"Business Communication","t":"HKD 2025","k":""},{"id":"MAN101","c":4,"s":8.2,"n":"Principles of Management","t":"HKD 2025","k":""},{"id":"MAT102","c":4,"s":6.8,"n":"Statistics for Business","t":"HKD 2025","k":""},{"id":"BUS201","c":4,"s":8.3,"n":"Leadership and Entrepreneurship","t":"HKG 2025","k":""},{"id":"BUS311","c":4,"s":8.9,"n":"Business Analytics","t":"HKG 2025","k":""},{"id":"FOU201","c":3,"s":8.5,"n":"Marxist-Leninist Philosophy","t":"HKG 2025","k":""},{"id":"MAR201","c":4,"s":8,"n":"Consumer Behaviour","t":"HKG 2025","k":""},{"id":"ADM537003","c":0,"s":null,"n":"Adviser Meetings 3.1","t":"HKC 2025","k":"*"},{"id":"BUS302","c":4,"s":8,"n":"International Business","t":"HKC 2025","k":""},{"id":"MAN201","c":4,"s":8.5,"n":"Organizational Behaviour","t":"HKC 2025","k":""},{"id":"MAR311","c":4,"s":8,"n":"Business Research Methods","t":"HKC 2025","k":""},{"id":"BUS301","c":4,"s":8.5,"n":"Business Law","t":"HKD 2026","k":""},{"id":"FOU202","c":2,"s":8.3,"n":"Marxist - Leninist Political Economics","t":"HKD 2026","k":""},{"id":"FOU402","c":2,"s":8,"n":"Ho Chi Minh Ideology","t":"HKD 2026","k":""},{"id":"ISB536001","c":0,"s":null,"n":"Tien BH YT","t":"HKD 2026","k":"*"},{"id":"ISB536002","c":0,"s":null,"n":"Tien BH TN","t":"HKD 2026","k":"*"},{"id":"MAN305","c":4,"s":8.1,"n":"Management Information System","t":"HKD 2026","k":""},{"id":"SDE599001","c":5,"s":null,"n":"Giáo dục quốc phòng - an ninh","t":"HKD 2026","k":"*"},{"id":"FIN201","c":4,"s":7.4,"n":"Corporate Finance","t":"HKG 2026","k":""},{"id":"FOU203","c":2,"s":8.7,"n":"Scientific Socialism","t":"HKG 2026","k":""},{"id":"MAR304","c":4,"s":8.1,"n":"International Marketing","t":"HKG 2026","k":""},{"id":"MAR306","c":4,"s":8,"n":"Enterprise, Innovation and Markets","t":"HKG 2026","k":""},{"n":"International Business Strategy","id":"BUS306","c":4,"t":"HKC 2026","k":"","s":5,"p":null,"parts":null},{"n":"Supply Chain Management","id":"BUS308","c":4,"t":"HKC 2026","k":"","s":8.6,"p":null,"parts":null},{"n":"History of Communist Party of Vietnam","id":"FOU204","c":2,"t":"HKC 2026","k":"","s":8.5,"p":null,"parts":null},{"n":"Globalization & Sustainability","id":"MAN306","c":4,"t":"HKC 2026","k":"","s":8.4,"p":null,"parts":null},{"id":"BUS304","c":4,"s":null,"n":"Problem Solving in Organization in International Business","t":"HKD 2027","k":""},{"id":"BUS305","c":4,"s":null,"n":"Export Strategy and Application","t":"HKD 2027","k":""},{"id":"BUS307","c":4,"s":null,"n":"Managing in the Global Environment","t":"HKD 2027","k":""},{"id":"BUS309","c":4,"s":null,"n":"The Markets of Asia","t":"HKD 2027","k":""},{"n":"Final Business Projects","id":"RES401","c":10,"t":"Chưa phân học kỳ","k":"","s":null,"p":null}],"target":3.28,"reviewedRES401":true,"uid":1798390066230}</script><script>
+const initial=`HKC 2024
+ADM537000 0 - Adviser Meetings 1.1
+ECO101 4 6.6 Principles of Economics
+FOU106 4 7.9 Academic English
+MAR101 4 8.3 Principles of Marketing
+MAT101 4 6.6 Mathematics for Business
+HKD 2025
+ACC201 4 7 Principles of Accounting
+ADM537002 0 - Adviser Meetings 2.1
+FOU105 4 8 Business Communication
+MAN101 4 8.2 Principles of Management
+MAT102 4 6.8 Statistics for Business
+HKG 2025
+BUS201 4 8.3 Leadership and Entrepreneurship
+BUS311 4 8.9 Business Analytics
+FOU201 3 8.5 Marxist-Leninist Philosophy
+FOU434 1 8 Physical Education 01
+MAR201 4 8 Consumer Behaviour
+HKC 2025
+ADM537003 0 - Adviser Meetings 3.1
+BUS302 4 8 International Business
+FOU444 2 8.6 Physical Education 02
+MAN201 4 8.5 Organizational Behaviour
+MAR311 4 8 Business Research Methods
+HKD 2026
+ADM537004 0 - Adviser Meetings 4.1
+BUS301 4 8.5 Business Law
+FOU202 2 8.3 Marxist - Leninist Political Economics
+FOU402 2 8 Ho Chi Minh Ideology
+ISB536001 0 - Tien BH YT
+ISB536002 0 - Tien BH TN
+MAN305 4 8.1 Management Information System
+SDE599001 5 - Giáo dục quốc phòng - an ninh
+HKG 2026
+FIN201 4 7.4 Corporate Finance
+FOU203 2 8.7 Scientific Socialism
+MAR304 4 8.1 International Marketing
+MAR306 4 8 Enterprise, Innovation and Markets
+HKC 2026
+ADM537005 0 - Adviser Meetings 5.1
+BUS306 4 - International Business Strategy
+BUS308 4 - Supply Chain Management
+FOU204 2 - History of Communist Party of Vietnam
+MAN306 4 - Globalization & Sustainability
+HKD 2027
+BUS304 4 - Problem Solving in Organization in International Business
+BUS305 4 - Export Strategy and Application
+BUS307 4 - Managing in the Global Environment
+BUS309 4 - The Markets of Asia
+INS536002 0 - Phí bảo hiểm y tế`
+let t,base=[]
+for(let line of initial.split('\n')){
+ if(line.startsWith('HK')){t=line;continue}
+ let [id,c,s,...n]=line.split(' ')
+ base.push({id,c:+c,s:s==='-'?null:+s,n:n.join(' '),t,k:!+c||['FOU434','FOU444','SDE599001'].includes(id)?'*':''})
+}
+const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const paths={cap:'M1 9l11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7',book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5Q17 3 12 6v15',plus:'M5 12h14M12 5v14',down:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',edit:'M4 16 16 4q2-2 4 0t0 4L8 20l-5 1zM14 6l4 4',target:'M21 11a9 9 0 1 1-8-8M16 12a4 4 0 1 1-4-4m0 4 9-9m-4 0v4h4'}
+const icon=k=>'<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
+document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)))
+const levels=[[9,'A+',4],[8.5,'A',4],[8,'B+',3.5],[7,'B',3],[6.5,'C+',2.5],[5.5,'C',2],[5,'D+',1.5],[4,'D',1],[3,'F+',.5],[0,'F',0]]
+const round=(n,d=1)=>Math.round(n*10**d+1e-8)/10**d,fmt=(n,d=2)=>n==null?'—':round(n,d).toFixed(d).replace('.',','),grade=n=>levels.find(l=>round(n)>=l[0]),calc=(a,b,w)=>Math.min(a*b===0?4.9:10,round((a*w+b*(100-w))/100))
+const rankOf=x=>x==null?'Chưa có điểm':x>=3.6?'Xuất sắc':x>=3.2?'Giỏi':x>=2.5?'Khá':x>=2?'Trung bình':x>=1?'Yếu':'Kém'
+$('scale').innerHTML='<tr><th>Hệ 10</th><th>Chữ</th><th>Hệ 4</th></tr>'+levels.map(([v,l,g],i)=>'<tr><td>'+fmt(v,1)+' – '+fmt(i?levels[i-1][0]-.1:10,1)+'</td><td>'+l+'</td><td>'+fmt(g,1)+'</td></tr>').join('')
+$('want').innerHTML=levels.slice(0,7).map(([v,l])=>'<option value="'+v+'">'+l+'</option>').join('')
+let data=JSON.parse($('seed').textContent)||{courses:base,target:3.5}
+const key='ueh.personal.v1.'+(data.uid||'main')
+try{data=JSON.parse(localStorage.getItem(key))||data}catch{}
+let all=data.courses,tab=0,unit=4,ordered=()=>[...new Set(all.map(x=>x.t))].sort((a,b)=>Number(a==='Chưa phân học kỳ')-Number(b==='Chưa phân học kỳ'))
+if(!data.reviewedRES401){
+ if(!all.some(x=>x.id.trim().toUpperCase()==='RES401'||/^final business projects?$/i.test(x.n.trim()))){
+  all.push({id:'RES401',n:'Final Business Projects',t:'Chưa phân học kỳ',c:10,k:'',s:null})
+ }
+ data.reviewedRES401=true
+ save()
+}
+function save(){try{localStorage.setItem(key,JSON.stringify(data));$('status').textContent='Đã lưu trên trình duyệt này'}catch{$('status').textContent='Không lưu được. Hãy tải bản sao trước khi đóng.'}}
+function summary(arr,plan=false){
+ let c=0,p=0,h=0,e=0,left=0
+ for(let x of arr){
+ if(['M','P'].includes(x.k))e+=x.c
+ if(x.k)continue
+ let s=x.s??(plan?x.p:null)
+ if(s==null){left+=x.c;continue}
+ c+=x.c;p+=grade(s)[2]*x.c;h+=s*x.c;if(s>=5)e+=x.c
+ }
+ return {c,p,e,left,4:c?p/c:null,10:c?h/c:null}
+}
+$('goal').value=data.target
+function forecast(){
+ let a=summary(all,true),g=$('goal'),u=+g.value
+ if(!g.value||!g.validity.valid){$('result').textContent='Nhập GPA từ 0 đến 4, tối đa 2 chữ số thập phân.';return}
+ if(data.target!==u){data.target=u;save()}
+ let n=a.left,need=(u*(a.c+n)-a.p)/n,max=(a.p+n*4)/(a.c+n),added=a.c-summary(all).c
+ $('result').innerHTML='<div class="forecast"><small>'+(added?'GPA dự kiến · thêm '+added+' TC':'GPA hiện tại')+'</small><div><b>'+fmt(a[4])+'</b> / 4,00</div><div class="track"><i style="width:'+a[4]*25+'%"></i><em style="left:'+u*25+'%"></em></div><small>Hệ 10 · '+fmt(a[10])+' &nbsp; / &nbsp; '+rankOf(a[4])+'</small></div><p>'+(n?need>4+1e-9?'Nếu đạt A cho cả '+n+' tín chỉ còn lại, GPA tối đa là <b>'+fmt(max)+'</b>.':need<=0?'Đã đủ điểm cho mục tiêu. Hãy đảm bảo qua từng môn.':'Cần trung bình ít nhất <b>'+fmt(Math.ceil(need*100-1e-7)/100)+'/4</b> cho <b>'+n+' tín chỉ</b> chưa nhập để đạt '+fmt(u)+'.':!a.c?'Thêm học phần để dự trù.':a[4]>=u?'Đã đạt mục tiêu.':'Còn thiếu '+fmt(u-a[4])+' GPA so với mục tiêu.')+'</p><p><small>Tính trên tất cả học kỳ trong bảng. Điểm dự kiến không thay đổi GPA chính thức.</small></p>'
+}
+function chart(v){
+ unit=v;$('four').className=v===4?'on':'';$('ten').className=v===10?'on':''
+ let points=ordered().map(t=>[t,summary(all.filter(x=>x.t===t))[v]]).filter(x=>x[1]!=null).slice(-7)
+ if(!points.length){$('plot').textContent='Chưa có điểm';return}
+ let min=Math.max(0,Math.floor(Math.min(...points.map(x=>x[1])))-.5),y=n=>18+(v-n)*125/(v-min), coords=points.map(([t,n],i)=>[65+i*437/Math.max(1,points.length-1),y(n)])
+ let svg='<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#32b9a3" stop-opacity=".28"/><stop offset="1" stop-color="#32b9a3" stop-opacity=".01"/></linearGradient></defs>'
+ for(let i=0;i<=3;i++){let yy=18+i*125/3;svg+='<text x="15" y="'+(yy+5)+'">'+fmt(v-(v-min)*i/3,1)+'</text><path stroke="#dae3e4" stroke-dasharray="4 4" d="M38 '+yy+'H532"/>'}
+ svg+='<path fill="url(#fill)" d="M'+coords.join(' L')+' V144H65Z"/><polyline fill="none" stroke="#00877a" stroke-width="3" points="'+coords.join(' ')+'"/>'
+ coords.forEach(([x,y],i)=>{let [t,n]=points[i];svg+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="white" stroke="#00877a" stroke-width="3"/><text x="'+x+'" y="'+(y-11)+'" fill="#12534f" font-weight="650">'+fmt(n)+'</text><text x="'+x+'" y="171"><title>'+esc(t)+'</title>'+esc(t.replace(' 20',' ’').slice(0,8))+'</text>'})
+ $('plot').innerHTML='<svg class="chart" viewBox="0 0 545 180" font-size="13" text-anchor="middle" fill="#64777e">'+svg+'</svg>'
+}
+const pending=x=>!x.k&&x.s==null
+function list(){
+ let f=$('term').value,arr=all.filter(x=>!f||x.t===f)
+ $('tabs').innerHTML=['Chờ điểm','Đã có điểm','Tất cả'].map((l,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="tab='+i+';list()">'+l+' ('+arr.filter(x=>i===0?pending(x):i===1?x.s!=null:true).length+')</button>').join('')
+ let body=''
+ for(let t of (tab===0?ordered():ordered().reverse())){
+ let group=arr.filter(x=>x.t===t&&(tab===0?pending(x):tab===1?x.s!=null:true))
+ if(!group.length)continue
+ let a=summary(all.filter(x=>x.t===t))
+ body+='<tr class="group"><td colspan="6">'+esc(t)+' &nbsp; · &nbsp; '+(a.c?'GPA '+fmt(a[4])+' &nbsp; · &nbsp; TB '+fmt(a[10]):a.left+' tín chỉ chờ điểm')+'</td></tr>'
+ for(let x of group){
+ let i=all.indexOf(x),s=x.s??x.p,l=s==null?'—':grade(s)[1]
+ body+='<tr><td>'+esc(x.n)+(x.k==='*'?' *':'')+'<small>'+esc(x.id)+(x.k==='*'?' · Không tính GPA':'')+'</small></td><td>'+x.c+'</td><td>'+(pending(x)?'<input aria-label="Dự kiến '+esc(x.n)+'" placeholder="—" type="number" min="0" max="10" step=".1" value="'+(x.p??'')+'" oninput="plan(this,'+i+')" onchange="this.reportValidity()">':fmt(s,1))+'</td><td id="l'+i+'">'+badge(x.k&&x.k!=='*'?x.k:l)+'</td><td class="optional" id="v'+i+'">'+(!x.k&&s!=null?fmt(grade(s)[2],1):'—')+'</td><td><button title="Sửa học phần" aria-label="Sửa '+esc(x.n)+'" class="plain" onclick="edit('+i+')">'+icon('edit')+'</button></td></tr>'
+ }
+ }
+ $('rows').innerHTML=body?'<table><thead><tr><th>Học phần</th><th>TC</th><th>'+(tab===0?'Dự kiến':'Hệ 10')+'</th><th>Chữ</th><th class="optional">Hệ 4</th><th></th></tr></thead>'+body+'</table>':'<p style="padding:25px">Không có học phần phù hợp.</p>'
+}
+function badge(l){return l==='—'?l:'<span class="badge '+(['D','F+','F'].includes(l)?'bad':'')+'">'+l+'</span>'}
+function plan(el,i){
+ let x=all[i],s=el.validity.valid&&el.value!==''?+el.value:null
+ x.p=s;delete x.parts
+ $('l'+i).innerHTML=s==null?'—':badge(grade(s)[1]);$('v'+i).textContent=s==null?'—':fmt(grade(s)[2],1)
+ save();forecast()
+}
+function clearPlans(){if(all.some(x=>x.p!=null)&&confirm('Xóa tất cả điểm dự kiến ở mọi học kỳ?')){all.forEach(x=>{if(x.p!=null){delete x.p;delete x.parts}});save();render()}}
+function render(){
+ let a=summary(all),f=$('term').value
+ $('gpa').innerHTML=fmt(a[4])+' <span>/ 4,00</span>'
+ $('rank').textContent='✦  '+rankOf(a[4])
+ $('stats').innerHTML='<div><small>Trung bình hệ 10</small><b>'+fmt(a[10])+'</b></div><div><small>Tín chỉ tích lũy</small><b>'+a.e+'</b></div>'
+ $('terms').innerHTML=ordered().map(t=>'<option>'+esc(t)+'</option>').join('')
+ $('term').innerHTML='<option value="">Tất cả học kỳ</option>'+$('terms').innerHTML
+ if(ordered().includes(f))$('term').value=f
+ chart(unit);list();forecast()
+}
+let idx
+const val=id=>$(id).value.trim(),num=id=>val(id)===''?null:+val(id)
+function edit(i){
+ idx=i;let x=all[i]||{c:4,t:$('term').value||ordered().at(-1)||'',k:''}
+ $('titleEdit').textContent=i==null?'Thêm học phần':'Sửa học phần';$('remove').hidden=i==null
+ for(let [id,v] of Object.entries({course:x.n,code:x.id,credit:x.c,semester:x.t,kind:x.k,mode:x.p!=null?'plan':'real',score:x.s??x.p,method:x.parts?'parts':'direct',qt:x.parts?.a,ck:x.parts?.b,weight:x.parts?.w??50,want:8.5}))$(id).value=v??''
+ preview();$('editor').showModal()
+}
+function preview(){
+ let parts=val('method')==='parts',a=num('qt'),b=num('ck'),w=num('weight'),s=num('score'),text=''
+ $('parts').hidden=!parts;$('direct').hidden=parts;$('score').disabled=parts
+ for(let id of ['qt','ck','weight'])$(id).disabled=!parts
+ if(parts){
+ s=a==null||b==null||!w?null:calc(a,b,w)
+ if(a!=null&&w&&w<=70){
+ let min=Array.from({length:101},(_,i)=>i/10).find(z=>calc(a,z,w)>=num('want'))
+ text=min==null?'Không thể đạt mức đã chọn.':'Cần cuối kỳ ≥ '+fmt(min,1)+' để đạt '+$('want').selectedOptions[0].text+'.'
+ }
+ }
+ $('preview').textContent=($('form').matches(':invalid')&&s!=null&&(s<0||s>10)?'Điểm phải từ 0 đến 10.':s!=null&&s>=0&&s<=10?fmt(s,1)+' · '+grade(s)[1]+'   ':'')+text
+ return {s:s==null?null:round(s),parts:parts?{a,b,w}:null}
+}
+$('form').oninput=preview
+$('form').onsubmit=e=>{
+ e.preventDefault()
+ let {s,parts}=preview(),k=val('kind'),p=val('mode')==='plan'
+ if(k&&p){alert('Chỉ dự trù cho môn tính GPA.');return}
+ if(k&&k!=='*'&&s!=null){alert('Hãy để trống điểm số khi dùng mã đặc biệt.');return}
+ let x={n:val('course'),id:val('code'),c:num('credit'),t:val('semester'),k,s:p?null:s,p:p?s:null,parts}
+ if(idx==null)all.push(x);else all[idx]=x
+ if($('term').value!==x.t)$('term').value=''
+ tab=pending(x)?0:x.s==null?2:1;finish()
+}
+function finish(){$('editor').close();save();render()}
+$('remove').onclick=()=>{if(confirm('Xóa '+all[idx].n+' khỏi sổ điểm?')){all.splice(idx,1);finish()}}
+function backup(){
+ let doc=document.documentElement.cloneNode(true)
+ doc.querySelector('#seed').textContent=JSON.stringify({...data,uid:Date.now()}).replaceAll('<','\\u003c')
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>'+doc.outerHTML],{type:'text/html;charset=utf-8'}));a.download='So-diem-UEH-'+Date.now()+'.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+document.querySelector('.goal').insertAdjacentHTML('beforeend','<details style="margin-top:16px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Đối chiếu chương trình ISB K50</summary><p>RES401 · Final Business Projects là môn bắt buộc 10 tín chỉ, chưa phân học kỳ. Môn này được thêm để dự trù, chưa có trong bảng điểm UEH.</p><p>Nhóm tự chọn cần 8 tín chỉ. MAR306 đã đạt 4 tín chỉ, BUS309 đang chờ điểm 4 tín chỉ.</p><p>FOU406 · Military Education là môn điều kiện 4 tín chỉ. Bảng điểm ghi SDE599001 (5 tín chỉ ngoài chương trình). Cần xác nhận việc công nhận với UEH. Cả hai đều không tính GPA.</p><p><a href="https://student.ueh.edu.vn/Home/StudyPrograms" target="_blank" rel="noreferrer">Chương trình đào tạo UEH ↗</a></p></details>')
+render()
+</script>
+</body></html>
